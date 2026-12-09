@@ -14,15 +14,15 @@ python _src/build.py
 
 ### Preview build (current)
 
-The repo is currently published as a client preview at https://newlifemarketing.github.io/Pro-Tile-Site/, built with:
+The repo is currently published as a client preview at https://newlifemarketing.github.io/protile-site/, built with:
 
 ```
-MSYS_NO_PATHCONV=1 PREVIEW_BASE=/Pro-Tile-Site python _src/build.py
+MSYS_NO_PATHCONV=1 PREVIEW_BASE=/protile-site python _src/build.py
 ```
 
-(`MSYS_NO_PATHCONV=1` stops Git Bash on Windows from turning `/Pro-Tile-Site` into a Windows path. In PowerShell: `$env:PREVIEW_BASE="/Pro-Tile-Site"; python _src/build.py`.)
+(`MSYS_NO_PATHCONV=1` stops Git Bash on Windows from turning `/protile-site` into a Windows path. In PowerShell: `$env:PREVIEW_BASE="/protile-site"; python _src/build.py`.)
 
-That prefixes every root-relative link with `/Pro-Tile-Site`, adds `noindex` to every page, blocks crawlers in `robots.txt` and removes `CNAME`. For launch, run the plain build (no `PREVIEW_BASE`) so links are root-relative again and `CNAME` comes back.
+That prefixes every root-relative link with `/protile-site`, adds `noindex` to every page, blocks crawlers in `robots.txt` and removes `CNAME`. For launch, run the plain build (no `PREVIEW_BASE`) so links are root-relative again and `CNAME` comes back.
 
 ## Before launch
 
