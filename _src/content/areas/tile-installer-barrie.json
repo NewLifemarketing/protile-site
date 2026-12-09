@@ -1,0 +1,82 @@
+{
+  "slug": "tile-installer-barrie",
+  "town": "Barrie",
+  "type": "tile",
+  "meta_title": "Tile Installer in Barrie, Ontario | Pro Tile Solutions",
+  "meta_description": "Tile installer in Barrie for large format tile, floors, backsplashes, fireplaces and heated floors. Schluter certified. Call (705) 772-7066 for a quote.",
+  "kicker": "Tile work for Barrie and Simcoe County",
+  "h1": "Tile Installer in Barrie",
+  "hero_sub": "Large format floor tile, backsplashes, fireplace walls, tile stairs and heated floors from a Schluter certified family crew.",
+  "intro": [
+    "Pro Tile Solutions is a <strong>tile installer for Barrie</strong> homeowners who want tile work done by a crew that does tile every day. We install floor tile, wall tile, large format porcelain, kitchen backsplashes, fireplace surrounds, tile stairs, outdoor tile and heated floors, and we repair and regrout existing tile.",
+    "We are based in Haliburton and Minden, and Barrie is on the outer edge of our service area, so here we focus on tile projects where our experience makes a real difference. Call or text (705) 772-7066 for a free on-site visit and quote."
+  ],
+  "local": {
+    "h2": "Tile in Barrie Homes",
+    "paragraphs": [
+      "Barrie is a city in Simcoe County on Kempenfelt Bay, part of Lake Simcoe. A large share of homes here were built in subdivisions over the past few decades, often with builder grade tile in the entry and bathrooms, carpet or laminate elsewhere, and an unfinished basement. That makes for a lot of upgrade work: replacing small builder tile with large format porcelain, tiling over a basement slab, or adding a proper backsplash to a kitchen.",
+      "Winters in Simcoe County mean snow, slush and road salt coming in the front door. Entry and mudroom floors take that wear first, and a well set porcelain tile with a darker grout handles it far better than laminate."
+    ]
+  },
+  "sections": [
+    {
+      "h2": "Large Format Tile Installation",
+      "paragraphs": [
+        "Large format porcelain, in sizes like 24 x 48 inches and bigger, is a popular tile upgrade in Barrie. Fewer grout lines make a floor look cleaner and easier to keep clean. The catch is that large tiles show every dip in the floor, so the prep is everything.",
+        "We check the floor for flatness with a long straightedge, grind high spots, fill low spots with levelling compound, and back butter each tile for full mortar coverage. A levelling clip system keeps the edges even while the mortar sets. Skip these steps and you get tiles that rock, edges that catch and hollow spots that crack later. See <a href=\"/tile-installation/\">tile installation</a> for more."
+      ]
+    },
+    {
+      "h2": "Basement Tile and Heated Floors",
+      "paragraphs": [
+        "Finishing a basement is often the reason Barrie homeowners call a tile contractor. Concrete slabs are cold and can carry moisture, and porcelain tile over an uncoupling membrane is one of the most reliable floors you can put down there. It will not swell or rot if the basement ever takes on water.",
+        "Electric <a href=\"/heated-floors/\">heated floors</a> under basement tile turn a cold rec room into a space people actually use in January. The system runs on its own thermostat, connected by an electrician."
+      ]
+    },
+    {
+      "h2": "Backsplashes, Fireplaces and Tile Stairs",
+      "paragraphs": [
+        "Beyond floors, we tile the surfaces that make a room look finished.",
+        "Each of these has its own prep. A backsplash wall needs to be flat and clean, a fireplace surround needs heat rated materials and correct clearances, and outdoor tile needs a base that drains so freeze and thaw do not lift it. Our <a href=\"/kitchen-backsplash-installation/\">backsplash</a> and <a href=\"/fireplace-tile/\">fireplace tile</a> pages go into more detail."
+      ],
+      "bullets": [
+        "Kitchen backsplashes in subway, mosaic, glass and large format tile",
+        "Fireplace surrounds and full height feature walls in porcelain or natural stone",
+        "Tile stairs with proper edge profiles on each nosing",
+        "Covered porch and patio tile in frost resistant porcelain",
+        "Laundry room and mudroom floors and walls"
+      ]
+    },
+    {
+      "h2": "Fixing Builder Grade Tile Problems",
+      "paragraphs": [
+        "We see the same tile problems in many newer homes: cracked tiles in a line over a subfloor seam, grout that has crumbled at the entry, and tiles that sound hollow when you tap them. These come from fast installs with thin mortar, no movement joints and no uncoupling membrane.",
+        "Sometimes a repair or <a href=\"/tile-grout-repair/\">regrouting</a> is enough. If the problem is under the tile, the honest answer is to remove it, fix the base and reset. We will tell you which one your floor needs at the site visit."
+      ]
+    }
+  ],
+  "featured_services": ["tile-installation", "heated-floors", "kitchen-backsplash-installation", "tile-grout-repair"],
+  "faqs": [
+    {
+      "q": "Do you install tile in Barrie outside of bathrooms?",
+      "a": "Yes, we install tile throughout the house. That includes entries, kitchens, basements, laundry rooms, backsplashes, fireplace walls, stairs and covered porches. We also install vinyl plank, laminate and hardwood flooring. Barrie is on the outer edge of our service area, so call (705) 772-7066 to find out when we can book your site visit."
+    },
+    {
+      "q": "Why does large format tile cost more to install?",
+      "a": "Large format tile takes more prep and more care. The floor has to be flatter than for small tile, each tile needs mortar on both the floor and its back, and the tiles are heavy and harder to handle. That extra time is what prevents uneven edges, hollow spots and cracking, and it is worth it when the prep is done properly."
+    },
+    {
+      "q": "Can you tile over the builder tile in my entry?",
+      "a": "Sometimes, but usually we do not recommend it. If the existing tile is cracked or hollow, the problem is underneath and will carry through. Tiling over also raises the floor height at doors and transitions. In most cases, removing the old tile and fixing the subfloor gives a longer lasting result. We will check at the free on-site visit."
+    },
+    {
+      "q": "What grout colour works best for a Barrie entry?",
+      "a": "A mid grey or darker grout is the most practical choice for an entry that sees snow, salt and slush. White and light grouts show staining quickly. A good quality, stain resistant grout helps too. We bring grout samples along with your tile samples so you can see them together in your own home before choosing."
+    },
+    {
+      "q": "Are you a Schluter certified tile installer?",
+      "a": "Yes. Pro Tile Solutions is Schluter certified, and we use Schluter membranes, profiles and waterproofing systems on our installs. We can install other brands a client chooses, but rates and guarantees can change when a different system is used. We will explain any difference when we quote your job."
+    }
+  ],
+  "nearby": ["tile-installer-orillia", "tile-installer-gravenhurst", "tile-installer-lindsay"]
+}

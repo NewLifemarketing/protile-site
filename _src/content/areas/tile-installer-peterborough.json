@@ -1,0 +1,82 @@
+{
+  "slug": "tile-installer-peterborough",
+  "town": "Peterborough",
+  "type": "tile",
+  "meta_title": "Tile Installer Peterborough, ON | Pro Tile Solutions",
+  "meta_description": "Tile installer in Peterborough for floor tile, flooring, backsplashes, fireplaces and heated floors. Schluter certified family crew. Call (705) 772-7066.",
+  "kicker": "Tile and flooring for Peterborough and area",
+  "h1": "Tile Installer and Flooring in Peterborough",
+  "hero_sub": "Tile floors, vinyl plank, laminate and hardwood, fireplace tile and heated floors for Peterborough homes and cottages.",
+  "intro": [
+    "Pro Tile Solutions works as a <strong>tile installer in Peterborough</strong> for homeowners and cottage owners who want tile and flooring done by a crew that specializes in it. We install floor and wall tile, backsplashes, fireplace surrounds, tile stairs and heated floors, plus vinyl plank, laminate and hardwood flooring.",
+    "We are based in Haliburton and Minden, and Peterborough is on the outer edge of our service area. Call or text (705) 772-7066 and we will let you know when we can come out for a free quote."
+  ],
+  "local": {
+    "h2": "Tile and Flooring in Peterborough Homes",
+    "paragraphs": [
+      "Peterborough sits on the Otonabee River in Peterborough County. The city has a wide range of homes, from older houses near the downtown core to newer subdivisions, and the floors in each need different prep.",
+      "Older houses often have plank subfloors and floors that have gone out of level after decades of settling. Tile can go into those rooms, but the floor usually needs to be stiffened and levelled first, or the grout will crack. Newer homes tend to have flatter subfloors and concrete basement slabs that make a good base for tile or vinyl plank once they are checked for moisture."
+    ]
+  },
+  "sections": [
+    {
+      "h2": "Flooring Installation in Peterborough",
+      "paragraphs": [
+        "Many of our Peterborough calls are about flooring as much as tile. We install vinyl plank, laminate, hardwood and tile, which lets us do a whole main floor in one job, with tile in the entry and kitchen and a wood look plank through the living areas.",
+        "Each type has its place. Vinyl plank is waterproof and a good choice for basements and cottages. Laminate is hard wearing in dry rooms. Hardwood suits heated living spaces with stable humidity. Tile is the most durable option for entries, kitchens, laundry rooms and bathrooms. See <a href=\"/flooring-installation/\">flooring installation</a> for more on each."
+      ]
+    },
+    {
+      "h2": "Basement Floors and Heated Tile",
+      "paragraphs": [
+        "Finishing a basement usually means dealing with a concrete slab that is cold and sometimes damp. Before any flooring goes down, we check the slab for moisture and flatness. Tile or vinyl plank over a suitable membrane handles basement conditions far better than carpet or laminate.",
+        "Adding electric <a href=\"/heated-floors/\">in-floor heating</a> under basement tile keeps the room comfortable through the winter. The heating cable sits in a membrane under the tile and runs on a thermostat connected by an electrician."
+      ]
+    },
+    {
+      "h2": "Fireplace Tile and Feature Walls",
+      "paragraphs": [
+        "A tiled fireplace surround or feature wall is a good way to update a living room without a full renovation. We work with porcelain, natural stone, marble and large format tile, follow the fireplace manufacturer's clearances and use setting materials suited to the heat.",
+        "Large format tile on a feature wall needs a flat wall and a careful layout so the grout lines fall where they should around the firebox and mantel. See <a href=\"/fireplace-tile/\">fireplace tile</a> for more on what we do."
+      ]
+    },
+    {
+      "h2": "Why the Prep Matters More Than the Tile",
+      "paragraphs": [
+        "Most tile failures we are called to fix come from the layer under the tile, not the tile itself. Before setting any tile, we check these things.",
+        "Getting these right is what keeps a tile floor from cracking or coming loose years later. Our <a href=\"/tile-installation/\">tile installation</a> page explains each step."
+      ],
+      "bullets": [
+        "The subfloor is stiff enough for the tile size and type",
+        "The floor is flat, with high spots ground down and low spots filled",
+        "An uncoupling membrane is used where wood or concrete may move",
+        "Movement joints are left at walls and across large open areas",
+        "The right mortar is used, with full coverage under large tiles"
+      ]
+    }
+  ],
+  "featured_services": ["flooring-installation", "tile-installation", "heated-floors", "fireplace-tile"],
+  "faqs": [
+    {
+      "q": "Do you install flooring in Peterborough, or only tile?",
+      "a": "Both. We install vinyl plank, laminate, hardwood and tile, so one crew can handle every floor in the project. That makes transitions between rooms cleaner, because the same people are setting the heights on both sides. We bring samples to your home with our floor store at your door service."
+    },
+    {
+      "q": "How far ahead should I book a Peterborough tile job?",
+      "a": "As early as you can, especially for spring to fall. Peterborough is on the outer edge of our service area, so we book on-site visits by schedule, and we take 7 to 10 jobs a month across all our towns. Call or text (705) 772-7066 and we will tell you when we can next come out for a free quote."
+    },
+    {
+      "q": "Can tile go directly on a basement slab?",
+      "a": "Often, yes, but the slab needs to be checked first. We look for moisture, cracks and flatness. Small cracks are handled with a crack isolation or uncoupling membrane, and uneven areas are levelled. If the slab has a moisture problem, that has to be dealt with before any flooring goes down, whether tile or vinyl plank."
+    },
+    {
+      "q": "Is vinyl plank or tile better in a cottage near Peterborough?",
+      "a": "For entries, bathrooms and laundry rooms, tile is the better choice because it handles water and grit best. For living rooms and bedrooms in a cottage, vinyl plank is a good option. It is waterproof, handles temperature changes in a cottage that sits cold, and feels warmer underfoot than tile."
+    },
+    {
+      "q": "Can I buy my own tile and have you install it?",
+      "a": "Yes. You can pick tile or flooring from a local store and we will install it, or we can source it for you. We will check that what you choose suits the room before it is ordered. If you supply a waterproofing system other than Schluter for a wet area, our rates and guarantee can change."
+    }
+  ],
+  "nearby": ["tile-installer-lakefield", "tile-installer-lindsay", "tile-installer-haliburton"]
+}
