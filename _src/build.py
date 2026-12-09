@@ -614,7 +614,7 @@ def not_found():
 
 # ---------------------------------------------------------------- write
 
-# Preview build for a GitHub Pages project URL (e.g. PREVIEW_BASE=/Pro-Tile-Site):
+# Preview build for a GitHub Pages project URL (e.g. PREVIEW_BASE=/protile-site):
 # prefixes root-relative links, adds noindex, blocks robots and drops CNAME.
 BASE = os.environ.get("PREVIEW_BASE", "").rstrip("/")
 
