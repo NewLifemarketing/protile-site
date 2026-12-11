@@ -55,7 +55,12 @@
       ]
     }
   ],
-  "featured_services": ["outdoor-tile", "tile-installation", "kitchen-backsplash-installation", "tile-grout-repair"],
+  "featured_services": [
+    "outdoor-tile",
+    "tile-installation",
+    "kitchen-backsplash-installation",
+    "tile-grout-repair"
+  ],
   "faqs": [
     {
       "q": "Can you tile the front steps or porch of my Minden home?",
@@ -78,5 +83,11 @@
       "a": "It depends on the area, the tile you pick, the condition of the subfloor and how much cutting the layout needs. There is no minimum job size. We give you a written price after a free on-site visit. Call (705) 772-7066 and we will set up a time."
     }
   ],
-  "nearby": ["tile-installer-haliburton", "tile-installer-lindsay", "tile-installer-bracebridge", "tile-installer-gravenhurst"]
+  "nearby": [
+    "tile-installer-haliburton",
+    "tile-installer-lindsay",
+    "tile-installer-bracebridge",
+    "tile-installer-gravenhurst",
+    "tile-installer-fenelon-falls"
+  ]
 }

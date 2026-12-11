@@ -48,7 +48,12 @@
       ]
     }
   ],
-  "featured_services": ["tile-installation", "flooring-installation", "kitchen-backsplash-installation", "heated-floors"],
+  "featured_services": [
+    "tile-installation",
+    "flooring-installation",
+    "kitchen-backsplash-installation",
+    "heated-floors"
+  ],
   "faqs": [
     {
       "q": "Should I choose tile or vinyl plank for a Lakefield cottage?",
@@ -71,5 +76,10 @@
       "a": "Yes. The site visit and quote are always free. Call or text (705) 772-7066, Monday to Friday, 9am to 6pm, or email jhenryinstallations@gmail.com. Let us know which rooms you want tiled and the approximate size, and we will set up a time to come out."
     }
   ],
-  "nearby": ["tile-installer-peterborough", "tile-installer-lindsay", "tile-installer-bancroft"]
+  "nearby": [
+    "tile-installer-peterborough",
+    "tile-installer-lindsay",
+    "tile-installer-bancroft",
+    "tile-installer-bobcaygeon"
+  ]
 }

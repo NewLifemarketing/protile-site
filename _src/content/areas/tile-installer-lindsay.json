@@ -55,7 +55,12 @@
       ]
     }
   ],
-  "featured_services": ["flooring-installation", "floor-store-at-your-door", "tile-installation", "heated-floors"],
+  "featured_services": [
+    "flooring-installation",
+    "floor-store-at-your-door",
+    "tile-installation",
+    "heated-floors"
+  ],
   "faqs": [
     {
       "q": "Do you install flooring in Lindsay or only tile?",
@@ -78,5 +83,11 @@
       "a": "Call or text (705) 772-7066 to book a free on-site visit. We measure the space, check the subfloor and go over material options. You get a quote after that. The price depends on square footage, the product you choose and how much floor prep is needed."
     }
   ],
-  "nearby": ["tile-installer-peterborough", "tile-installer-lakefield", "tile-installer-minden", "tile-installer-orillia"]
+  "nearby": [
+    "tile-installer-peterborough",
+    "tile-installer-lakefield",
+    "tile-installer-minden",
+    "tile-installer-orillia",
+    "tile-installer-bobcaygeon"
+  ]
 }

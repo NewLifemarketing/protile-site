@@ -8,7 +8,7 @@
   "h1": "Bathroom Renovations in Lindsay",
   "hero_sub": "Full bathroom remodels, custom showers and tub replacements for Lindsay homes, from older houses near downtown to newer builds and lake properties.",
   "intro": [
-    "Pro Tile Solutions provides <strong>bathroom renovations in Lindsay</strong> and the area around it. We are a family run company based in Haliburton and Minden, and Lindsay is one of our regular service areas. Jason Henry has 24 years in renovation and tile.",
+    "Pro Tile Solutions provides <strong>bathroom renovations in Lindsay</strong> and the area around it. We are a family run company based in Haliburton and Minden, and Lindsay is one of our regular service areas. The Henry family has over 45 years in tile.",
     "We handle the bathroom from demo to finish with our own crew, and bring in subtrades for plumbing and electrical. You deal with one company the whole way through. Call or text <strong>(705) 772-7066</strong> to book a free on-site visit and quote."
   ],
   "local": {
@@ -55,7 +55,12 @@
       ]
     }
   ],
-  "featured_services": ["bathroom-renovations", "custom-tile-showers", "bathtub-shower-replacement", "glass-shower-doors"],
+  "featured_services": [
+    "bathroom-renovations",
+    "custom-tile-showers",
+    "bathtub-shower-replacement",
+    "glass-shower-doors"
+  ],
   "faqs": [
     {
       "q": "Do you travel to Lindsay for bathroom renovations?",
@@ -78,5 +83,11 @@
       "a": "Yes. We bring samples to your home through our floor store at your door service, and you can also pick materials at a local store and have us source them. We sell vanities, showers, tubs, glass doors and fixtures, or you can supply your own."
     }
   ],
-  "nearby": ["bathroom-renovations-peterborough", "bathroom-renovations-minden", "bathroom-renovations-lakefield", "bathroom-renovations-orillia"]
+  "nearby": [
+    "bathroom-renovations-peterborough",
+    "bathroom-renovations-minden",
+    "bathroom-renovations-lakefield",
+    "bathroom-renovations-orillia",
+    "bathroom-renovations-bobcaygeon"
+  ]
 }

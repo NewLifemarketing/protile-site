@@ -39,7 +39,8 @@ SERVICE_ORDER = [
 ]
 TOWNS = [("haliburton", "Haliburton"), ("minden", "Minden"), ("bracebridge", "Bracebridge"), ("orillia", "Orillia"),
          ("lindsay", "Lindsay"), ("gravenhurst", "Gravenhurst"), ("huntsville", "Huntsville"), ("bancroft", "Bancroft"),
-         ("lakefield", "Lakefield"), ("peterborough", "Peterborough"), ("barrie", "Barrie")]
+         ("lakefield", "Lakefield"), ("bobcaygeon", "Bobcaygeon"), ("fenelon-falls", "Fenelon Falls"),
+         ("peterborough", "Peterborough"), ("barrie", "Barrie")]
 
 def load(kind):
     out = {}
@@ -100,7 +101,7 @@ STOCK_ALT = {
     "glass-shower-doors": "Frameless glass shower enclosure with a grey double vanity and a freestanding tub",
     "kitchen-backsplash-installation": "White subway tile kitchen backsplash behind a range with white shaker cabinets",
     "kitchen-renovations": "Renovated kitchen with a mosaic tile backsplash, stainless range hood and light cabinets",
-    "tile-installation": "Tile installer spreading thinset and setting floor tile",
+    "tile-installation": "Large format porcelain tile on a bathroom floor and shower walls",
     "flooring-installation": "Living room with wide plank hardwood flooring and a fireplace",
     "heated-floors": "Bathroom with large format porcelain floor and wall tile, a tub and a floating vanity",
     "fireplace-tile": "Living room with a tiled fireplace surround and a wood mantel",
@@ -223,7 +224,7 @@ def footer():
     areas = "".join(f'<li><a href="/{area_slug(s, "bathroom")}/">{t}</a></li>' for s, t in TOWNS if area_slug(s, "bathroom") in AREAS)
     return f'''<footer class="site-footer"><div class="wrap">
 <div class="foot-grid">
-<div class="foot-brand"><div class="foot-logo">{LOGO_LIGHT}</div><p>Family-run bathroom renovation and tile company based in Haliburton and Minden. Schluter certified and $2 million liability insured. Owner Jason Henry has 24 years in the trade.</p>
+<div class="foot-brand"><div class="foot-logo">{LOGO_LIGHT}</div><p>Family-run bathroom renovation and tile company based in Haliburton and Minden. Schluter certified and $2 million liability insured. The Henry family has over 45 years in tile.</p>
 <p><a href="{TEL}"><strong>{PHONE}</strong></a> (call or text)<br><a href="mailto:{EMAIL}">{EMAIL}</a><br>Monday to Friday, 9am to 6pm</p></div>
 <div><h4>Services</h4><ul>{svc}<li><a href="/services/">All services</a></li></ul></div>
 <div><h4>Service Areas</h4><ul>{areas}<li><a href="/service-areas/">All service areas</a></li></ul></div>
@@ -326,7 +327,7 @@ def side(extra_links):
     links = "".join(f'<li><a href="/{s}/">{e(label(s) if s in SERVICES else AREAS.get(s, {}).get("h1", s))}</a></li>' for s in extra_links)
     return f'''<aside class="sidebar">
 <div class="side-box cta"><h3>Free On-Site Quote</h3><p>We come to your home or cottage, measure, show you options and quote the job. No charge.</p><a class="btn btn-primary" href="/free-quote/">Get a Free Quote</a><a class="btn btn-light" href="{TEL}">{PHONE}</a></div>
-<div class="side-box"><h3>Why Pro Tile</h3><ul class="checks"><li>Owner with 24 years in tile and renovation</li><li>Schluter certified installers</li><li>Lifetime leak warranty on custom tile shower bases</li><li>$2 million liability insured</li><li>Family-run crew</li></ul></div>
+<div class="side-box"><h3>Why Pro Tile</h3><ul class="checks"><li>Henry family, over 45 years in tile</li><li>Schluter certified installers</li><li>Lifetime leak warranty on custom tile shower bases</li><li>$2 million liability insured</li><li>Family-run crew</li></ul></div>
 {f'<div class="side-box"><h3>Related</h3><ul>{links}</ul></div>' if links else ''}
 </aside>'''
 
@@ -407,7 +408,7 @@ HOME_FAQS = [
     {"q": "Do you charge for a quote?", "a": f"No. The on-site visit and quote are free. We come to your home or cottage, measure the space, talk through what you want, bring tile and flooring options to look at, and give you a clear price. Call or text <a href=\"{TEL}\">{PHONE}</a> to book a time."},
     {"q": "How long does a bathroom renovation take?", "a": "A typical 100 sq ft bathroom with a new shower, toilet and vanity takes about 3 to 4 days once we start. Many custom tile showers and tub or shower replacements are done in 2 to 3 days. We give you the schedule in your quote so you know what to expect."},
     {"q": "How much does a custom tile shower cost?", "a": "A custom tile shower for a standard 5 ft by 3 ft space starts at $4,000. An acrylic shower insert for the same size starts at $1,800, including labour and material. Your price depends on the tile, the layout, niches and benches, and what we find behind the old walls, so call for details."},
-    {"q": "What areas do you serve?", "a": "We are based in Haliburton and Minden and travel up to about two hours. That covers Haliburton County, Bancroft, Bracebridge, Gravenhurst, Huntsville, Orillia, Lindsay and Lakefield, with Peterborough and Barrie on the outer edge. See our <a href=\"/service-areas/\">service areas</a> page."},
+    {"q": "What areas do you serve?", "a": "We are based in Haliburton and Minden and travel up to about two hours. That covers Haliburton County, Bancroft, Bracebridge, Gravenhurst, Huntsville, Orillia, Lindsay, Lakefield, Bobcaygeon and Fenelon Falls, with Peterborough and Barrie on the outer edge. See our <a href=\"/service-areas/\">service areas</a> page."},
     {"q": "Do you warranty your work?", "a": "Yes. Our custom tile shower bases carry a lifetime warranty against leaking. That warranty covers the shower base we build. It does not cover plumbing work or clogged drains. We are also $2 million liability insured."},
     {"q": "Do I have to buy my own tile?", "a": "No. Our floor store at your door service brings tile and flooring options to your home. If nothing there suits you, you can pick something at a local flooring store and we either source it or you buy it there. Learn more on our <a href=\"/floor-store-at-your-door/\">floor store at your door</a> page."},
     {"q": "Do you work on cottages?", "a": "Yes. Cottage owners are a big part of our work. We know the issues cottages bring, like moisture in buildings that sit closed over winter, hard well water and tight access, and we plan the job around them."},
@@ -420,7 +421,7 @@ def home():
     body = f'''<section class="hero has-bg"><img class="hero-bg" src="/assets/img/large-format-bathroom-floor-tile-1600.webp" srcset="/assets/img/large-format-bathroom-floor-tile-960.webp 960w, /assets/img/large-format-bathroom-floor-tile-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high"><div class="wrap"><div>
 <span class="kicker">Haliburton &middot; Minden &middot; Bracebridge &middot; Orillia</span>
 <h1>Bathroom Renovations and Custom Tile in Haliburton and Minden</h1>
-<p class="hero-sub">Pro Tile Solutions is a family-run, Schluter certified tile company led by Jason Henry, who has 24 years in the trade. We build custom tile showers, full bathroom renovations, backsplashes and floors for homes and cottages across Haliburton County and the surrounding towns.</p>
+<p class="hero-sub">Pro Tile Solutions is run by the Henry family, with over 45 years of experience in tile. We are Schluter certified and build custom tile showers, full bathroom renovations, backsplashes and floors for homes and cottages across Haliburton County and the surrounding towns.</p>
 <div class="btn-row"><a class="btn btn-primary" href="/free-quote/">Get a Free Quote</a><a class="btn btn-light" href="{TEL}">Call or Text {PHONE}</a></div>
 <ul class="hero-points"><li><span class="tick"></span>Lifetime leak warranty on custom tile shower bases</li><li><span class="tick"></span>Schluter certified installers</li><li><span class="tick"></span>Most showers done in 2 to 3 days</li><li><span class="tick"></span>$2 million liability insured</li></ul>
 </div>
@@ -449,7 +450,7 @@ def home():
 <section class="section"><div class="wrap">
 <div class="section-head center"><span class="eyebrow">Why Pro Tile Solutions</span><h2>Why Homeowners and Cottage Owners Call Us</h2></div>
 <div class="grid g3">
-<div class="card"><h3>24 Years in the Trade</h3><p>Jason started tiling as a kid on his dad's job sites, then spent years in tile sales and installation in Toronto and Durham Region before bringing the business home to Haliburton.</p></div>
+<div class="card"><h3>Over 45 Years in the Family</h3><p>Tile is the Henry family trade. Jason started tiling as a kid on his dad's job sites, then spent years in tile sales and installation in Toronto and Durham Region before bringing the business home to Haliburton.</p></div>
 <div class="card"><h3>Schluter Certified</h3><p>We build showers with Schluter waterproofing systems and are certified to install them. That is what lets us put a lifetime leak warranty on our custom tile shower bases.</p></div>
 <div class="card"><h3>Family-Run Crew</h3><p>Jason, his dad and his uncle are the main installers on a team of six.</p></div>
 <div class="card"><h3>Fast Turnarounds</h3><p>Most custom tile showers and tub or shower replacements are done in 2 to 3 days. A typical 100 sq ft bathroom takes about 3 to 4 days.</p></div>
@@ -482,7 +483,7 @@ def home():
 {faq_html(HOME_FAQS)}
 {cta_band()}'''
     return "/", page("/", "Bathroom Renovations & Tile Haliburton | Pro Tile Solutions",
-                     "Bathroom renovations, custom tile showers and tile installation in Haliburton and Minden. Schluter certified, 24 years. Free on-site quotes.",
+                     "Bathroom renovations, custom tile showers and tile installation in Haliburton and Minden. Schluter certified, 45+ years in the family. Free on-site quotes.",
                      body, [faq_ld(HOME_FAQS)])
 
 def services_hub():
@@ -502,24 +503,24 @@ def services_hub():
 def areas_hub():
     bc = [("Service Areas", None)]
     body = f'''<section class="hero simple"><div class="wrap"><div>{crumbs(bc)}<span class="kicker">Up to two hours from Haliburton and Minden</span><h1>Service Areas</h1><p class="hero-sub">We are based in Haliburton and Minden and work across Haliburton County and the towns around it. Pick your town to see what we do there.</p></div></div></section>
-<section class="section"><div class="wrap"><div class="section-head"><h2>Towns We Serve</h2><p class="lead">Haliburton, Minden, Bracebridge and Orillia are our core areas. Peterborough and Barrie are on the outer edge of our range, and we book visits there by schedule.</p></div>{area_links("both")}</div></section>
-<section class="section alt"><div class="wrap narrow content"><h2>Cottage Work Across the Region</h2><p>A large share of our work is on cottages and seasonal homes. Many are on back lakes or private roads, sit closed through the winter, and run on well water. We plan for that: we check for moisture before we start, choose grout and sealers that hold up to hard water, and schedule around when you can be there.</p><p>If your town is not listed but you are within about two hours of Haliburton, call or text <a href="{TEL}">{PHONE}</a> and ask. We will tell you straight whether we can do the job.</p></div></section>
+<section class="section"><div class="wrap"><div class="section-head"><h2>Towns We Serve</h2><p class="lead">Haliburton, Minden, Bracebridge and Orillia are our core areas. Peterborough and Barrie are on the outer edge of our range.</p></div>{area_links("both")}</div></section>
+<section class="section alt"><div class="wrap narrow content"><h2>Cottage Work Across the Region</h2><p>A large share of our work is on cottages and seasonal homes. Many are on back lakes or private roads, sit closed through the winter, and run on well water. We plan each job around the property, and we offer moisture and mold assessments for cottages that sit closed through the winter.</p><p>If your town is not listed but you are within about two hours of Haliburton, call or text <a href="{TEL}">{PHONE}</a> and ask. We will tell you straight whether we can do the job.</p></div></section>
 {cta_band()}'''
     return "/service-areas/", page("/service-areas/", "Service Areas: Haliburton, Minden & Area | Pro Tile",
-        "Pro Tile Solutions serves Haliburton, Minden, Bracebridge, Orillia, Lindsay, Huntsville, Gravenhurst, Bancroft, Lakefield, Peterborough and Barrie.", body, [crumbs_ld(bc)])
+        "Pro Tile Solutions serves Haliburton, Minden, Bracebridge, Orillia, Lindsay, Huntsville, Gravenhurst, Bancroft, Lakefield, Bobcaygeon, Fenelon Falls, Peterborough and Barrie.", body, [crumbs_ld(bc)])
 
 def about():
     bc = [("About", None)]
-    body = f'''<section class="hero simple has-bg">{hero_bg("s:bathroom-renovations")}<div class="wrap"><div>{crumbs(bc)}<span class="kicker">Family Run</span><h1>About Pro Tile Solutions</h1><p class="hero-sub">A family tile crew from Haliburton, led by Jason Henry with 24 years in renovation and tile, Schluter certified, and focused on bathrooms done right.</p>
+    body = f'''<section class="hero simple has-bg">{hero_bg("s:bathroom-renovations")}<div class="wrap"><div>{crumbs(bc)}<span class="kicker">Family Run</span><h1>About Pro Tile Solutions</h1><p class="hero-sub">The Henry family tile company from Haliburton, with over 45 years of experience, Schluter certified, and focused on bathrooms done right.</p>
 <div class="btn-row"><a class="btn btn-primary" href="/free-quote/">Get a Free Quote</a></div></div></div></section>
 <section class="stats"><div class="wrap">
-<div class="stat"><b>24</b><span>Years in the trade</span></div><div class="stat"><b>7</b><span>Years as Pro Tile Solutions</span></div>
+<div class="stat"><b>45+</b><span>Years of Henry family experience</span></div><div class="stat"><b>7</b><span>Years as Pro Tile Solutions</span></div>
 <div class="stat"><b>120</b><span>Projects completed</span></div><div class="stat"><b>6</b><span>People on the team</span></div>
 </div></section>
 <section class="section"><div class="wrap split top"><div class="content">
 <span class="eyebrow">Our Story</span><h2>Learned on the Job Site, Brought Home to Haliburton</h2>
 <p>Jason Henry got into tile by following his dad around job sites as a kid. Tile started as a summer job and turned into a career. He worked in tile sales and installation in Toronto and Durham Region, learning both sides of the business: what customers ask for, and what it takes to install it so it lasts.</p>
-<p>About seven years ago he brought that experience home and started Pro Tile Solutions to serve Haliburton, Minden and the towns around them. Today the company is a team of six, and the main installers are still family: Jason, his dad and his uncle.</p>
+<p>About seven years ago he brought that experience home and started Pro Tile Solutions to serve Haliburton, Minden and the towns around them. Today the company is a team of six, and the main installers are still family: Jason, his dad and his uncle. The Henry name has been in tile for a long time, and the family has over 45 years of experience in the trade.</p>
 <p>We are best at bathrooms. Custom tile showers, walk-in showers, tub replacements and full bathroom renovations make up most of our work, along with backsplashes, floors and fireplaces.</p>
 </div>{photo("niche-shower", "", caption=True)}</div></section>
 <section class="section alt"><div class="wrap">

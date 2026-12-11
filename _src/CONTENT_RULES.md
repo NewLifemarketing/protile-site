@@ -7,6 +7,7 @@ Every page on this site is written from these rules. Read all of it before writi
 - Business: Pro Tile Solutions. Owner: Jason Henry.
 - Based in Haliburton / Minden, Ontario. No public address. Service-area business.
 - Phone (call or text): (705) 772-7066. Email: jhenryinstallations@gmail.com. Hours: Monday to Friday, 9am to 6pm.
+- Lead with the Henry family: the Henry family has over 45 years of experience in tile (Jason's own figure is 24 years in renovation and tile; use it only in his personal story). Jason likes the story of working in the city and bringing the business home.
 - Jason has 24 years in renovation and tile. Pro Tile Solutions has been running about 7 years. About 120 projects completed.
 - Family run: team of 6. Jason, his dad and his uncle are the main installers. Jason started following his dad around job sites as a kid, started tile as a summer job, then worked in tile sales and installation in Toronto and Durham Region before bringing the business home to Haliburton and Minden.
 - Schluter certified. Uses Schluter waterproofing systems. Will install client-chosen brands, but rates and guarantees can change when the client supplies a different system.
@@ -23,7 +24,7 @@ Every page on this site is written from these rules. Read all of it before writi
 - Sells (no online store): showers, bathtubs, glass shower doors, glass tub doors, fixtures, vanities.
 - Moisture and mold assessments plus preventive services.
 - Capacity 7 to 10 jobs a month. Busiest spring to fall.
-- Travels up to about 2 hours from Haliburton / Minden. Service areas: Haliburton, Minden, Lindsay, Orillia, Bracebridge, Gravenhurst, Huntsville, Bancroft, Lakefield, plus Peterborough and Barrie on the outer edge.
+- Travels up to about 2 hours from Haliburton / Minden. Service areas: Haliburton, Minden, Lindsay, Orillia, Bracebridge, Gravenhurst, Huntsville, Bancroft, Lakefield, plus Peterborough and Barrie on the outer edge. Bobcaygeon and Fenelon Falls added Dec 2026 at Jason's request.
 - Materials: porcelain, ceramic, natural stone, marble, large format, mosaic, glass tile. Flooring: vinyl plank, laminate, hardwood, tile.
 
 ## Never invent
@@ -140,5 +141,5 @@ Service pages: intro 2 paragraphs, 5 to 7 sections (most with 2 to 3 paragraphs,
 
 ## Place names (client rule)
 - Never write "Muskoka", "Kawartha(s)", "Kawartha Lakes" or "cottage country". Jason never named those regions.
-- Only use his named towns: Haliburton, Minden, Lindsay, Orillia, Bracebridge, Gravenhurst, Huntsville, Bancroft, Lakefield, Peterborough, Barrie (plus Haliburton County).
+- Only use his named towns: Haliburton, Minden, Lindsay, Orillia, Bracebridge, Gravenhurst, Huntsville, Bancroft, Lakefield, Peterborough, Barrie, Bobcaygeon, Fenelon Falls (plus Haliburton County).
 - Headlines centre on Haliburton and Minden.

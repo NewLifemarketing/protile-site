@@ -22,7 +22,7 @@ STOCK = {
     "glass-shower-doors": ("frameless-glass-shower-enclosure", "photo-1744869524920-f0efc925b82f"),
     "kitchen-backsplash-installation": ("white-subway-tile-kitchen-backsplash", "photo-1582667407868-07060cb5e61f"),
     "kitchen-renovations": ("renovated-kitchen-mosaic-backsplash", "photo-1613545564248-3dee90e4d4b6"),
-    "tile-installation": ("tile-installer-setting-floor-tile", "photo-1747729495579-b26ab7b9c3a6"),
+    "tile-installation": ("large-format-porcelain-floor-wall-tile", "photo-1656646523907-97b094c7e63a"),
     "flooring-installation": ("hardwood-flooring-living-room", "photo-1560184897-1ee3713708ee"),
     "heated-floors": ("large-format-bathroom-floor-tile", "photo-1631889993959-41b4e9c6e3c5"),
     "fireplace-tile": ("tiled-fireplace-surround-living-room", "photo-1768488674723-2bf98b0a0515"),

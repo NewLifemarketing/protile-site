@@ -9,7 +9,7 @@
   "hero_sub": "Walk-in showers, tub conversions, custom tile and full bathroom remodels for Lakefield homes and cottages.",
   "intro": [
     "Pro Tile Solutions takes on <strong>bathroom renovations in Lakefield</strong> and the lake country north of Peterborough. Whether you want to swap a worn out tub for a walk-in shower, add a custom tile shower to a cottage or remodel a full bathroom, our family crew does the work start to finish, with subtrades for the plumbing and electrical.",
-    "Jason Henry has 24 years in renovation and tile, and Pro Tile Solutions has completed about 120 projects. We are Schluter certified and carry $2 million in liability insurance. Call or text (705) 772-7066 to book a free on-site visit and quote."
+    "The Henry family has over 45 years in tile, and Pro Tile Solutions has completed about 120 projects. We are Schluter certified and carry $2 million in liability insurance. Call or text (705) 772-7066 to book a free on-site visit and quote."
   ],
   "local": {
     "h2": "Lakefield Homes, Cottages and the Otonabee",
@@ -55,7 +55,12 @@
       ]
     }
   ],
-  "featured_services": ["walk-in-showers", "tub-to-shower-conversion", "glass-shower-doors", "custom-tile-showers"],
+  "featured_services": [
+    "walk-in-showers",
+    "tub-to-shower-conversion",
+    "glass-shower-doors",
+    "custom-tile-showers"
+  ],
   "faqs": [
     {
       "q": "Do you work in Lakefield and Selwyn Township?",
@@ -78,5 +83,10 @@
       "a": "Start with a proper waterproof system behind the tile, not just tile and grout over drywall, because grout is not waterproof. We build on Schluter membranes and give a lifetime warranty on our custom tile shower bases not leaking, which does not cover plumbing or clogged drains. After that, keep the silicone joints in good shape and drain the lines when the cottage is closed."
     }
   ],
-  "nearby": ["bathroom-renovations-peterborough", "bathroom-renovations-bancroft", "bathroom-renovations-lindsay"]
+  "nearby": [
+    "bathroom-renovations-peterborough",
+    "bathroom-renovations-bancroft",
+    "bathroom-renovations-lindsay",
+    "bathroom-renovations-bobcaygeon"
+  ]
 }

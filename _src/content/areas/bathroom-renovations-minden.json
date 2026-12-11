@@ -8,7 +8,7 @@
   "h1": "Bathroom Renovations in Minden",
   "hero_sub": "A family crew based in Haliburton and Minden for bathroom remodels, new showers and tub replacements in town and at the cottage.",
   "intro": [
-    "Pro Tile Solutions does <strong>bathroom renovations in Minden</strong> and across Minden Hills. We are based in Haliburton and Minden. Jason Henry, his dad and his uncle are the main installers, and Jason has 24 years in renovation and tile.",
+    "Pro Tile Solutions does <strong>bathroom renovations in Minden</strong> and across Minden Hills. We are based in Haliburton and Minden. Jason Henry, his dad and his uncle are the main installers, and the Henry family has over 45 years in tile.",
     "We take care of the full bathroom remodel. Our crew does demo, drywall, Schluter waterproofing, tile, vanities, glass doors and finishing, and subtrades handle plumbing and electrical. Call or text <strong>(705) 772-7066</strong> for a free on-site visit and quote."
   ],
   "local": {
@@ -56,7 +56,12 @@
       ]
     }
   ],
-  "featured_services": ["walk-in-showers", "tub-to-shower-conversion", "bathroom-products", "mold-moisture-assessments"],
+  "featured_services": [
+    "walk-in-showers",
+    "tub-to-shower-conversion",
+    "bathroom-products",
+    "mold-moisture-assessments"
+  ],
   "faqs": [
     {
       "q": "Are you actually local to Minden?",
@@ -79,5 +84,11 @@
       "a": "We stop and show you. Rotted subfloor, wet framing and mould behind old tile are common in older bathrooms. We explain what needs to be fixed and what it adds to the cost before we go further. Fixing it now is what keeps the new shower from failing."
     }
   ],
-  "nearby": ["bathroom-renovations-haliburton", "bathroom-renovations-lindsay", "bathroom-renovations-gravenhurst", "bathroom-renovations-bracebridge"]
+  "nearby": [
+    "bathroom-renovations-haliburton",
+    "bathroom-renovations-lindsay",
+    "bathroom-renovations-gravenhurst",
+    "bathroom-renovations-bracebridge",
+    "bathroom-renovations-fenelon-falls"
+  ]
 }
